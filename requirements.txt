@@ -1,0 +1,8 @@
+streamlit==1.40.0
+supabase==2.4.0
+st-supabase-connection==0.1.0
+pandas==2.2.0
+plotly==5.18.0
+fpdf2==2.7.9
+Pillow==10.2.0
+python-dateutil==2.8.2
